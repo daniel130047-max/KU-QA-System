@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>고려대 학습 질문답변 시스템</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="navbar" class="navbar glass" style="display: none;">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+      <a href="#" id="nav-brand" class="navbar-brand hover-scale">📘 KU Q&A Platform</a>
+      <div class="navbar-nav">
+        <span id="nav-user-info" style="font-size: 0.875rem; color: var(--text-muted);"></span>
+        <a href="#" id="nav-dashboard" class="nav-link">대시보드</a>
+        <a href="#" id="nav-answered" class="nav-link">답변완료 확인</a>
+        <button id="btn-logout" class="btn btn-outline" style="padding: 0.4rem 1rem; font-size: 0.875rem;">로그아웃</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content container" id="app-content">
+    <!-- View content will be injected here by app.js -->
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
